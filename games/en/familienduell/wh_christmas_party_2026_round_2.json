@@ -1,0 +1,134 @@
+{
+  "rounds": [
+    {
+      "multiply": 1,
+      "question": "Was ist der beste Mitternachtssnack?",
+      "answers": [
+        {
+          "ans": "Käsekrainer (inkl. Hotdog)",
+          "pnt": 22
+        },
+        {
+          "ans": "Leberkäse",
+          "pnt": 14
+        },
+        {
+          "ans": "Gulasch",
+          "pnt": 12
+        },
+        {
+          "ans": "Pizza",
+          "pnt": 10
+        },
+        {
+          "ans": "Döner Kebap",
+          "pnt": 8
+        }
+      ]
+    },
+    {
+      "multiply": 1,
+      "question": "Du triffst auf einen sprechenden Elch. Was machst du?",
+      "answers": [
+        {
+          "ans": "Mit ihm reden / unterhalten",
+          "pnt": 24
+        },
+        {
+          "ans": "Ihn Fragen ob er Emil heißt",
+          "pnt": 18
+        },
+        {
+          "ans": "Freundlich begrüßen",
+          "pnt": 12
+        },
+        {
+          "ans": "Den eigenen Drogenkonsum hinterfragen",
+          "pnt": 7
+        },
+        {
+          "ans": "Elchtest",
+          "pnt": 6
+        }
+      ]
+    },
+    {
+      "multiply": 1,
+      "question": "Was ist ein übliches Weihnachtsgeschenk das Papas bekommen?",
+      "answers": [
+        {
+          "ans": "Socken",
+          "pnt": 24
+        },
+        {
+          "ans": "Werkzeug",
+          "pnt": 17
+        },
+        {
+          "ans": "Alkohol",
+          "pnt": 11
+        },
+        {
+          "ans": "Gutscheine",
+          "pnt": 7
+        },
+        {
+          "ans": "Parfüm / Rasierwasser / Duft",
+          "pnt": 5
+        }
+      ]
+    },
+    {
+      "multiply": 1,
+      "question": "Welches Tier wäre am besten geeignet Bundespräsident zu sein?",
+      "answers": [
+        {
+          "ans": "Hund",
+          "pnt": 19
+        },
+        {
+          "ans": "Elefant",
+          "pnt": 9
+        },
+        {
+          "ans": "Löwe",
+          "pnt": 6
+        },
+        {
+          "ans": "Faultier",
+          "pnt": 5
+        },
+        {
+          "ans": "Adler",
+          "pnt": 4
+        }
+      ]
+    },
+    {
+      "multiply": 1,
+      "question": "Welche Weihnachtsbaumkugelfarbe ist die beste?",
+      "answers": [
+        {
+          "ans": "Rot",
+          "pnt": 58
+        },
+        {
+          "ans": "Gold",
+          "pnt": 19
+        },
+        {
+          "ans": "Silber",
+          "pnt": 6
+        },
+        {
+          "ans": "Weiß",
+          "pnt": 4
+        },
+        {
+          "ans": "Blau",
+          "pnt": 3
+        }
+      ]
+    }
+  ]
+}

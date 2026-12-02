@@ -1,0 +1,134 @@
+{
+  "rounds": [
+    {
+      "multiply": 1,
+      "question": "Welche:r willhabinger:in ist deiner Meinung nach die schnellste Person im Unternehmen und würde ein 100m Rennen gewinnen?",
+      "answers": [
+        {
+          "ans": "Martin Müller",
+          "pnt": 35
+        },
+        {
+          "ans": "Thomas Pfeiffer",
+          "pnt": 19
+        },
+        {
+          "ans": "Andi Rappold",
+          "pnt": 7
+        },
+        {
+          "ans": "Lukas Leidinger",
+          "pnt": 5
+        },
+        {
+          "ans": "Stefan Höck",
+          "pnt": 4
+        }
+      ]
+    },
+    {
+      "multiply": 1,
+      "question": "Was ist ein übliches Weihnachtsgeschenk das Mamas bekommen?",
+      "answers": [
+        {
+          "ans": "Gutscheine",
+          "pnt": 25
+        },
+        {
+          "ans": "Parfüm / Duft",
+          "pnt": 18
+        },
+        {
+          "ans": "Selbstgemachtes",
+          "pnt": 6
+        },
+        {
+          "ans": "Pflege- & Badeprodukte",
+          "pnt": 5
+        },
+        {
+          "ans": "Kerzen",
+          "pnt": 4
+        }
+      ]
+    },
+    {
+      "multiply": 1,
+      "question": "Was ist die beste Pasta-Form?",
+      "answers": [
+        {
+          "ans": "Spaghetti",
+          "pnt": 28
+        },
+        {
+          "ans": "Fusilli / Spiralen",
+          "pnt": 16
+        },
+        {
+          "ans": "Penne",
+          "pnt": 15
+        },
+        {
+          "ans": "Farfalle",
+          "pnt": 6
+        },
+        {
+          "ans": "Tagliatelle",
+          "pnt": 5
+        }
+      ]
+    },
+    {
+      "multiply": 1,
+      "question": "Welche:r willhabinger:in hat das ganze Jahr über die weihnachtlichste Ausstrahlung?",
+      "answers": [
+        {
+          "ans": "Olgu",
+          "pnt": 11
+        },
+        {
+          "ans": "Conny",
+          "pnt": 10
+        },
+        {
+          "ans": "Jessi",
+          "pnt": 9
+        },
+        {
+          "ans": "Yvonne",
+          "pnt": 8
+        },
+        {
+          "ans": "Barb",
+          "pnt": 5
+        }
+      ]
+    },
+    {
+      "multiply": 1,
+      "question": "Was sucht man im Haushalt am häufigsten, bzw. verlegt man im Haushalt am häufigsten?",
+      "answers": [
+        {
+          "ans": "Schlüssel",
+          "pnt": 25
+        },
+        {
+          "ans": "Handy / Smartphone",
+          "pnt": 17
+        },
+        {
+          "ans": "Schere",
+          "pnt": 15
+        },
+        {
+          "ans": "Fernbedienung",
+          "pnt": 11
+        },
+        {
+          "ans": "Brille (inkl. Sonnenbrille)",
+          "pnt": 8
+        }
+      ]
+    }
+  ]
+}

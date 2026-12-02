@@ -1,0 +1,108 @@
+{
+  "rounds": [
+    {
+      "multiply": 1,
+      "question": "Was ist ein Geruch aus deiner Kindheit, an den du dich noch ganz besonders gut erinnerst?",
+      "answers": [
+        {
+          "ans": "Weihnachtskekse / Bäckerei",
+          "pnt": 14
+        },
+        {
+          "ans": "Zimt",
+          "pnt": 7
+        },
+        {
+          "ans": "Weihnachtsbaum / Tannenduft",
+          "pnt": 5
+        },
+        {
+          "ans": "Essen von Oma & Mama",
+          "pnt": 5
+        },
+        {
+          "ans": "Grießkoch (inkl. mit Kakao)",
+          "pnt": 3
+        }
+      ]
+    },
+    {
+      "multiply": 1,
+      "question": "Welche Sorte Weihnachtskeks ist deiner Meinung nach überbewertet?",
+      "answers": [
+        {
+          "ans": "Vanillekipferl",
+          "pnt": 26
+        },
+        {
+          "ans": "Lebkuchen (alle Varianten)",
+          "pnt": 16
+        },
+        {
+          "ans": "Kokosgebäck (Busserl, Makronen, Kuppeln)",
+          "pnt": 12
+        },
+        {
+          "ans": "Linzer Augen",
+          "pnt": 8
+        },
+        {
+          "ans": "Schokokekse (inkl. Taler, Glasur)",
+          "pnt": 5
+        }
+      ]
+    },
+    {
+      "multiply": 1,
+      "question": "Welches Getränk geht absolut gar nicht?",
+      "answers": [
+        {
+          "ans": "Energy Drinks (Red Bull, Monster)",
+          "pnt": 11
+        },
+        {
+          "ans": "Cola-Rot / Wein-Cola-Mix",
+          "pnt": 9
+        },
+        {
+          "ans": "Jägermeister",
+          "pnt": 8
+        },
+        {
+          "ans": "Bier (inkl. alkoholfreies, Radler)",
+          "pnt": 6
+        },
+        {
+          "ans": "Matcha / Matcha Latte",
+          "pnt": 4
+        }
+      ]
+    },
+    {
+      "multiply": 1,
+      "question": "Welcher Urlaubsort wird in 10 Jahren am beliebtesten sein?",
+      "answers": [
+        {
+          "ans": "Skandinavien",
+          "pnt": 15
+        },
+        {
+          "ans": "Norwegen",
+          "pnt": 12
+        },
+        {
+          "ans": "Schweden",
+          "pnt": 10
+        },
+        {
+          "ans": "Balkonien, Zuhause",
+          "pnt": 8
+        },
+        {
+          "ans": "Italien",
+          "pnt": 5
+        }
+      ]
+    }
+  ]
+}
