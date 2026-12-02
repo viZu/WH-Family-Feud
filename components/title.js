@@ -27,7 +27,7 @@ export default function Title(props) {
   }
 
   return (
-    <div className="bg-[url('/WH_FD_background.png')] bg-cover items-end justify-center from-primary-900 flex via-primary-200 to-primary-900 min-h-screen min-w-screen">
+    <div className="bg-[url('/WH_FD_Background26.jpg')] bg-cover items-end justify-center from-primary-900 flex via-primary-200 to-primary-900 min-h-screen min-w-screen">
       <div
         style={{
           width: titleSize,
